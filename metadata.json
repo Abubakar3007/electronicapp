@@ -1,0 +1,5 @@
+{
+  "name": "ElectroMart - Electronics E-commerce Platform",
+  "description": "A responsive e-commerce website where sellers can upload and sell electronic products like TVs, coolers, washing machines, etc. Features customer, seller, and admin roles with dedicated dashboards.",
+  "requestFramePermissions": []
+}

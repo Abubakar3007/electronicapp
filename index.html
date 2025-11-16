@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ElectroMart</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              // Brand colors
+              primary: '#0284C7', // Sky Blue 600
+              accent: '#4F46E5',  // Indigo 600
+
+              // Semantic colors
+              danger: '#DC2626',
+              success: '#16A34A',
+              info: '#0EA5E9',
+
+              // UI colors
+              background: '#F8FAFC',      // Main background (Slate 50)
+              surface: '#FFFFFF',          // Card backgrounds (White)
+              border: '#E2E8F0',          // Borders (Slate 200)
+              
+              // Text colors
+              'text-main': '#1E293B',        // Primary text (Slate 800)
+              'text-muted': '#64748B',      // Secondary text (Slate 500)
+            },
+          },
+        },
+      }
+    </script>
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-router-dom": "https://aistudiocdn.com/react-router-dom@^7.9.6",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.29.1"
+  }
+}
+</script>
+</head>
+  <body class="bg-background text-text-main">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
